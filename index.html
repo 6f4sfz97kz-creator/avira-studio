@@ -23,9 +23,41 @@
 html[dir=rtl] body{font-family:'DM Sans',sans-serif}html[dir=rtl] .hero,html[dir=rtl] .about-grid{direction:rtl}html[dir=rtl] .hero-art:after{inset:18px 18px -18px -18px}html[dir=rtl] .hero-note{left:auto;right:-25px}html[dir=rtl] .service+.service{padding-left:0;padding-right:28px;border-left:0;border-right:1px solid var(--line)}
 @media(max-width:760px){.wrap{width:min(100% - 40px,560px)}.site-header{height:70px}.brand{font-size:22px}.menu-btn{display:block}.nav{display:none;position:absolute;top:69px;left:0;right:0;background:var(--ivory);padding:22px 25px 28px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:22px}.nav.open{display:flex}.nav-actions{gap:8px}.hero{grid-template-columns:1fr;padding:60px 0 75px;gap:50px;min-height:0}.hero h1{font-size:clamp(54px,15vw,78px)}.hero-art img{height:380px}.hero-note{left:-8px;bottom:-24px}.section{padding:78px 0}.section-head{display:block;margin-bottom:35px}.section-head p{margin-top:18px}.services{grid-template-columns:1fr}.service,.service+.service{padding:24px 0;min-height:0;border-left:0}.service h3{margin:16px 0 8px}.work-grid{grid-template-columns:1fr;gap:20px}.work-card img,.work-card:nth-child(2) img{height:300px}.work-card:nth-child(3){grid-column:auto;display:block}.work-card:nth-child(3) img{height:300px}.about-grid{grid-template-columns:1fr;gap:35px}.about-image img{height:330px}.process-grid{grid-template-columns:1fr 1fr;gap:28px 18px}.contact-grid{display:block}.contact .btn{margin-top:20px}.footer-row{align-items:flex-start;flex-direction:column}.mobile-cta{display:block;position:fixed;bottom:12px;left:12px;right:12px;z-index:19;text-align:center;box-shadow:0 8px 24px #101f3230}.footer{padding-bottom:85px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+/* Readability refinement */
+.eyebrow{font-size:11px}
+.nav{font-size:12px}
+.btn{font-size:11px}
+.lead{font-size:15px}
+.section-head p{font-size:13px}
+.service-num{font-size:11px}
+.service p{font-size:13px}
+.service-example{font-size:10px}
+.work-caption p{font-size:11px}
+.concept{font-size:10px}
+.about p{font-size:14px}
+.founder-line{font-size:11px!important}
+.values span{font-size:10px}
+.step b{font-size:11px}
+.step p{font-size:12px}
+.contact p{font-size:13px}
+.contact-note{font-size:11px!important}
+.footer-row{font-size:10px}
+.nav-actions .lang,.nav-actions .menu-btn{font-size:11px}
+/* AVIRA signature object: a small floating orbital sculpture */
+.avira-orbit{position:fixed;right:30px;top:46%;width:58px;height:58px;z-index:15;pointer-events:none;display:grid;place-items:center;opacity:.9;filter:drop-shadow(0 8px 16px rgba(16,31,50,.13));animation:avira-drift 5.5s ease-in-out infinite}
+.avira-orbit:before,.avira-orbit:after{content:"";position:absolute;border:1px solid var(--bronze);border-radius:50%;inset:3px;transform:rotate(-28deg) scaleX(.68)}
+.avira-orbit:after{inset:8px;transform:rotate(58deg) scaleX(.72);border-color:var(--sage)}
+.avira-orbit-core{width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#f3f0e8 0 8%,#c5b69e 24%,#b18a60 62%,#806344 100%);box-shadow:inset -3px -4px 7px rgba(16,31,50,.22),0 0 0 5px rgba(168,180,160,.15);position:relative}
+.avira-orbit-core:after{content:"";position:absolute;width:5px;height:5px;border-radius:50%;background:var(--ivory);top:3px;left:4px;opacity:.9}
+@keyframes avira-drift{0%,100%{transform:translate3d(0,-8px,0) rotate(-7deg)}50%{transform:translate3d(0,9px,0) rotate(9deg)}}
+@media(max-width:760px){.eyebrow{font-size:10px}.lead{font-size:14px}.section-head p{font-size:13px}.service p{font-size:13px}.about p{font-size:14px}.step p{font-size:12px}.avira-orbit{right:12px;top:auto;bottom:94px;width:43px;height:43px;opacity:.76}.avira-orbit-core{width:15px;height:15px}}
+@media(prefers-reduced-motion:reduce){.avira-orbit{animation:none}}
+
 </style>
 </head>
 <body>
+<div class="avira-orbit" aria-hidden="true"><span class="avira-orbit-core"></span></div>
 <header class="site-header wrap">
 <a class="brand" href="#" aria-label="AVIRA Studio home">AVIRA<small>STUDIO</small></a>
 <nav class="nav" id="nav"><a href="#services" data-en="SERVICES" data-ar="خدماتنا">SERVICES</a><a href="#work" data-en="SELECTED WORK" data-ar="أعمال مختارة">SELECTED WORK</a><a href="#about" data-en="ABOUT" data-ar="من نحن">ABOUT</a><a href="#process" data-en="PROCESS" data-ar="منهجيتنا">PROCESS</a><a href="#contact" data-en="CONTACT" data-ar="تواصل">CONTACT</a></nav>
