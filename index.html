@@ -173,12 +173,12 @@ html[dir=rtl] body{font-family:'DM Sans',sans-serif}html[dir=rtl] .hero,html[dir
     <input type="hidden" name="_next" value="https://avirastudios.dpdns.org/thank-you.html">
     <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="form-honey" aria-hidden="true">
     <div class="form-grid">
-      <label>First name *<input type="text" name="First name" autocomplete="given-name" placeholder="Your first name" required></label>
-      <label>Last name *<input type="text" name="Last name" autocomplete="family-name" placeholder="Your last name" required></label>
-      <label>Email address *<input type="email" name="Email" autocomplete="email" placeholder="you@example.com" required></label>
-      <label>Phone number <span class="optional">(optional)</span><input type="tel" name="Phone number" autocomplete="tel" placeholder="+966 ..."></label>
+      <label>First name *<input type="text" name="first_name" autocomplete="given-name" placeholder="Your first name" required></label>
+      <label>Last name *<input type="text" name="last_name" autocomplete="family-name" placeholder="Your last name" required></label>
+      <label>Email address *<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+      <label>Phone number <span class="optional">(optional)</span><input type="tel" name="phone" autocomplete="tel" placeholder="+966 ..."></label>
       <label class="form-full">What can we help with?
-        <select name="Service interested in">
+        <select name="service">
           <option value="Not sure yet">Choose a service (optional)</option>
           <option>Website design & development</option>
           <option>Social media design</option>
@@ -186,7 +186,7 @@ html[dir=rtl] body{font-family:'DM Sans',sans-serif}html[dir=rtl] .hero,html[dir
           <option>Something else</option>
         </select>
       </label>
-      <label class="form-full">Tell us about your project *<textarea name="Message" rows="5" placeholder="A few details about your idea, goals or project..." required></textarea></label>
+      <label class="form-full">Tell us about your project *<textarea name="message" rows="5" placeholder="A few details about your idea, goals or project..." required></textarea></label>
     </div>
     <button class="btn form-submit" type="submit">SEND ENQUIRY <span aria-hidden="true">↗</span></button>
     <p class="form-note">Your details are only used to respond to your enquiry.</p>
