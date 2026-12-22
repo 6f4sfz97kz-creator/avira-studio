@@ -395,6 +395,15 @@ button:disabled{opacity:.65;cursor:wait;transform:none;box-shadow:none}
  .btn:hover,.btn:active{transform:none}
 }
 
+
+/* Cookie preference panel */
+.cookie-banner{position:fixed;left:22px;right:22px;bottom:22px;z-index:50;display:none;align-items:center;justify-content:space-between;gap:24px;max-width:980px;margin:auto;padding:22px 24px;background:#fbf9f3;color:var(--navy);border:1px solid rgba(16,31,50,.18);border-radius:18px;box-shadow:0 18px 55px rgba(16,31,50,.22)}
+.cookie-banner.show{display:flex}
+.cookie-copy{max-width:560px}.cookie-copy strong{display:block;font:22px 'Playfair Display',serif;margin-bottom:5px}.cookie-copy p{font-size:14px;line-height:1.6;color:#626b6b;margin:0}.cookie-copy a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.cookie-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.cookie-actions .btn{min-height:48px;padding:0 17px;font-size:11px;white-space:nowrap}
+.cookie-actions .cookie-essential{background:transparent;color:var(--navy);border:1px solid rgba(16,31,50,.35);box-shadow:none}
+@media(max-width:760px){.cookie-banner{left:12px;right:12px;bottom:82px;display:none;flex-direction:column;align-items:stretch;gap:15px;padding:18px;border-radius:15px}.cookie-banner.show{display:flex}.cookie-copy strong{font-size:20px}.cookie-copy p{font-size:13px}.cookie-actions{display:grid;grid-template-columns:1fr 1fr}.cookie-actions .btn{white-space:normal;padding:0 10px;min-height:50px;font-size:10px}}
+
 </style>
 </head>
 <body id="top">
@@ -457,9 +466,26 @@ button:disabled{opacity:.65;cursor:wait;transform:none;box-shadow:none}
 </div>
 </section>
 </main>
-<footer class="footer"><div class="wrap footer-row"><div><div class="footer-brand">AVIRA</div><div>IDEAS INTO EXPERIENCES.</div></div><div class="footer-links"><a href="#services">SERVICES</a><a href="#work">WORK</a><a href="#contact">CONTACT</a></div><div>© <span id="year">2026</span> AVIRA STUDIO</div></div></footer>
+<footer class="footer"><div class="wrap footer-row"><div><div class="footer-brand">AVIRA</div><div>IDEAS INTO EXPERIENCES.</div></div><div class="footer-links"><a href="#services">SERVICES</a><a href="#work">WORK</a><a href="#contact">CONTACT</a><a href="policies.html">TERMS &amp; POLICIES</a></div><div>© <span id="year">2026</span> AVIRA STUDIO</div></div></footer>
+<div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Cookie preferences" aria-live="polite">
+  <div class="cookie-copy"><strong>Your privacy matters.</strong><p>AVIRA currently uses essential local storage to remember this choice. No analytics or advertising cookies are configured. <a href="policies.html#">Read our Terms &amp; Policies</a>.</p></div>
+  <div class="cookie-actions"><button class="btn cookie-essential" id="cookie-essential" type="button">ONLY ESSENTIAL</button><button class="btn" id="cookie-all" type="button">ALLOW ALL COOKIES</button></div>
+</div>
+
 <a class="btn mobile-cta" href="#contact" data-en="LET'S TALK" data-ar="لنتحدث">LET'S TALK</a>
 <script>
+
+const cookieKey='avira-cookie-choice';
+const cookieBanner=document.getElementById('cookie-banner');
+function saveCookieChoice(choice){
+  try{localStorage.setItem(cookieKey,choice);cookieBanner.classList.remove('show');}
+  catch(e){cookieBanner.classList.remove('show');}
+}
+try{if(!localStorage.getItem(cookieKey))cookieBanner.classList.add('show');}
+catch(e){cookieBanner.classList.add('show');}
+document.getElementById('cookie-essential').addEventListener('click',()=>saveCookieChoice('essential'));
+document.getElementById('cookie-all').addEventListener('click',()=>saveCookieChoice('all'));
+
 const langBtn=document.getElementById('lang'),menuBtn=document.getElementById('menu'),nav=document.getElementById('nav');let current='en';
 function setLang(next){current=next;document.documentElement.lang=next;document.documentElement.dir=next==='ar'?'rtl':'ltr';document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=el.dataset[next]||el.dataset.en});langBtn.textContent=next==='en'?'عربي':'English';}
 langBtn.addEventListener('click',()=>setLang(current==='en'?'ar':'en'));menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',()=>nav.classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();
