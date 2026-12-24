@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#1C1C1A">
+<meta name="theme-color" content="#F3EEE5">
 <title>AVIRA Studios | Website Design &amp; Creative Studio in Riyadh</title>
 <meta name="description" content="AVIRA Studios designs websites, social media and visual identities for Riyadh businesses, with thoughtful creative direction and clear, goal-focused delivery.">
 <link rel="canonical" href="https://avirastudios.dpdns.org/">
@@ -404,6 +404,115 @@ button:disabled{opacity:.65;cursor:wait;transform:none;box-shadow:none}
 .cookie-actions .cookie-essential{background:transparent;color:var(--navy);border:1px solid rgba(16,31,50,.35);box-shadow:none}
 @media(max-width:760px){.cookie-banner{left:12px;right:12px;bottom:82px;display:none;flex-direction:column;align-items:stretch;gap:15px;padding:18px;border-radius:15px}.cookie-banner.show{display:flex}.cookie-copy strong{font-size:20px}.cookie-copy p{font-size:13px}.cookie-actions{display:grid;grid-template-columns:1fr 1fr}.cookie-actions .btn{white-space:normal;padding:0 10px;min-height:50px;font-size:10px}}
 
+
+/* AVIRA Studio — Quiet Luxury redesign */
+:root{
+ --ivory:#F3EEE5;--navy:#29251F;--sage:#D8D0C2;--bronze:#9B8063;
+ --ink:#29251F;--muted:#746D63;--line:rgba(41,37,31,.17);
+}
+html{scroll-padding-top:100px}
+body{background:#F3EEE5;color:#29251F;font-family:'DM Sans',sans-serif}
+.site-header.wrap{
+ width:min(1320px,calc(100% - 72px));height:82px;top:0;margin:0 auto;
+ padding:0 8px;border:0;border-bottom:1px solid rgba(41,37,31,.16);
+ border-radius:0;background:rgba(243,238,229,.96);box-shadow:none;backdrop-filter:blur(16px)
+}
+.brand{font-family:'Playfair Display',Georgia,serif;color:#29251F;letter-spacing:.18em}
+.brand small{color:#766D62}
+.nav{gap:10px}
+.nav a{padding:10px 12px;border-radius:0;color:#4E473F;font-size:11px;letter-spacing:.07em}
+.nav a:hover{background:transparent;color:#9B8063;transform:none}
+.nav-actions .lang,.nav-actions .menu-btn{border:0;border-bottom:1px solid rgba(41,37,31,.45);border-radius:0;padding:0 3px;min-height:36px;color:#29251F}
+.hero{
+ width:100%;max-width:none;min-height:680px;grid-template-columns:minmax(0,1fr) minmax(420px,.95fr);
+ gap:6%;padding:78px max(6vw,32px) 96px;background:
+ radial-gradient(ellipse at 76% 40%,rgba(210,198,180,.34),transparent 42%),
+ linear-gradient(115deg,#F3EEE5 0%,#EEE6DA 100%);
+}
+.hero-copy{max-width:650px;padding-left:max(0px,2vw)}
+.hero .eyebrow{color:#8B735A;letter-spacing:.25em;font-size:10px}
+.hero h1{font:400 clamp(60px,8vw,112px)/.94 'Playfair Display',Georgia,serif;letter-spacing:-.055em;color:#29251F;max-width:690px;margin:27px 0 25px}
+.hero h1 em{color:#8D745A}
+.lead{font-size:15px;line-height:1.9;color:#71695F;max-width:440px}
+.hero-art{padding:0 18px 18px 0}
+.hero-showcase{
+ min-height:510px;padding:24px;position:relative;overflow:hidden;
+ display:flex;flex-direction:column;justify-content:space-between;
+ background:linear-gradient(145deg,#D9CDBB 0%,#BDAA93 100%);
+ box-shadow:0 24px 60px rgba(57,45,33,.13);border:1px solid rgba(255,255,255,.48);
+}
+.hero-showcase:before{
+ content:"";position:absolute;inset:0;
+ background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.28) 48%,transparent 72%);
+ pointer-events:none
+}
+.showcase-top{position:relative;color:#4B4034;font-size:9px;letter-spacing:.2em}
+.showcase-window{
+ position:relative;min-height:385px;margin:12px 24px 20px;padding:25px 30px;
+ background:#F4EFE6;border:1px solid rgba(73,60,45,.12);
+ box-shadow:0 20px 42px rgba(58,44,29,.18);display:flex;flex-direction:column;justify-content:space-between;
+}
+.showcase-nav{border-bottom:1px solid #D8CCBC;padding-bottom:16px;color:#3C342B}
+.showcase-nav b{font:18px 'Playfair Display',Georgia,serif;letter-spacing:.13em}
+.showcase-nav span{font-size:8px;letter-spacing:.12em;color:#74695D}
+.showcase-body{padding:36px 0}
+.showcase-kicker{font-size:8px;letter-spacing:.22em;color:#8C745A}
+.showcase-body strong{display:block;font:400 clamp(48px,5vw,68px)/.96 'Playfair Display',Georgia,serif;letter-spacing:-.04em;color:#29251F;margin:17px 0}
+.showcase-body strong i{color:#92775C}
+.showcase-body p{font:13px 'DM Sans',sans-serif;color:#756B60}
+.showcase-cta{display:inline-block;margin-top:20px;padding-bottom:7px;border-bottom:1px solid #8D745A;font-size:8px;letter-spacing:.16em;color:#40372E}
+.showcase-foot{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #D8CCBC;padding-top:13px;font-size:7px;letter-spacing:.13em;color:#807568}
+.showcase-stamp{position:absolute;right:8px;bottom:22px;background:#29251F;color:#F3EEE5;padding:16px 20px;font:italic 15px 'Playfair Display',Georgia,serif;letter-spacing:.04em;box-shadow:0 12px 25px rgba(40,31,22,.2)}
+.hero-note{left:-24px;bottom:3px;background:#29251F;color:#F3EEE5;padding:17px 21px;font:italic 16px 'Playfair Display',Georgia,serif}
+.actions{gap:22px}
+.btn{border-radius:0;box-shadow:none;letter-spacing:.12em;min-height:50px}
+.btn:hover{box-shadow:none}
+.btn-outline{border:0;border-bottom:1px solid #8D745A;padding-left:4px;padding-right:4px}
+.trust-strip{background:#E8E0D4;border:0}
+.trust-items{padding-top:24px;padding-bottom:24px}
+.philosophy{background:#29251F}
+.section{padding-top:104px;padding-bottom:104px}
+.section-head h2,.about h2,.contact h2{font-family:'Playfair Display',Georgia,serif;letter-spacing:-.035em}
+.section-head .eyebrow,.eyebrow{color:#92775C}
+.services{border-top:1px solid var(--line)}
+.service{padding-top:28px}
+.service+.service{border-left:1px solid var(--line)}
+.service h3{font-family:'Playfair Display',Georgia,serif}
+.service-preview{background:#E6DED2}
+.why-section{background:#E9E2D7}
+.why-card{background:transparent;border-top:1px solid rgba(41,37,31,.2)}
+.trust-note{background:#DED4C6}
+.work-card,.portfolio-visual{border-radius:0}
+.portfolio-visual{background:#DED3C4}
+.portfolio-info h3{font-family:'Playfair Display',Georgia,serif}
+.about{background:#E7DFD3}
+.about-image img{filter:saturate(.72)}
+.step{border-color:rgba(41,37,31,.24)}
+.contact{background:#29251F}
+.enquiry-form{background:rgba(243,238,229,.045);border-color:rgba(243,238,229,.2);border-radius:0}
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea{border-radius:0}
+.footer{background:#211E1A}
+.cookie-banner{border-radius:0}
+.mobile-cta{border-radius:0}
+@media(max-width:760px){
+ .site-header.wrap{width:calc(100% - 32px);height:70px;margin:0 auto;padding:0 2px}
+ .nav{top:69px;background:#F3EEE5;border:1px solid rgba(41,37,31,.15);box-shadow:0 16px 30px rgba(41,37,31,.1)}
+ .hero{width:100%;display:grid;grid-template-columns:1fr;gap:40px;padding:58px 22px 78px;min-height:0}
+ .hero-copy{padding:0}
+ .hero h1{font-size:clamp(58px,15vw,82px)}
+ .hero-art{padding:0 8px 12px 0}
+ .hero-showcase{min-height:430px;padding:14px}
+ .showcase-window{min-height:330px;margin:8px 12px 16px;padding:18px}
+ .showcase-body{padding:22px 0}
+ .showcase-body strong{font-size:48px}
+ .showcase-nav b{font-size:14px}
+ .showcase-nav span{font-size:6px}
+ .hero-note{left:-6px;bottom:-4px;font-size:13px}
+ .section{padding-top:76px;padding-bottom:76px}
+ .service+.service{border-left:0;border-top:1px solid var(--line)}
+}
+@media(prefers-reduced-motion:reduce){.hero-showcase:before{display:none}}
+
 </style>
 </head>
 <body id="top">
@@ -415,8 +524,8 @@ button:disabled{opacity:.65;cursor:wait;transform:none;box-shadow:none}
 <main>
 <section class="hero wrap">
 <div class="hero-copy reveal"><div class="eyebrow" data-en="INDEPENDENT CREATIVE STUDIO · RIYADH" data-ar="استوديو إبداعي مستقل · الرياض">INDEPENDENT CREATIVE STUDIO · RIYADH</div>
-<h1 data-en="Make your first impression <em>count.</em>" data-ar="اجعل انطباعك الأول <em>مميزاً.</em>">Make your first impression <em>count.</em></h1>
-<p class="lead" data-en="Websites and visual design that help people understand what you offer, feel confident in your brand, and know what to do next." data-ar="مواقع وتصاميم بصرية تساعد عملاءك على فهم خدماتك والثقة بعلامتك ومعرفة خطوتهم التالية.">Websites and visual design that help people understand what you offer, feel confident in your brand, and know what to do next.</p>
+<h1 data-en="Ideas into <em>experiences.</em>" data-ar="أفكار تتحول إلى <em>تجارب.</em>">Ideas into <em>experiences.</em></h1>
+<p class="lead" data-en="Thoughtful websites, visual identities and creative content for brands ready to make a meaningful impression." data-ar="مواقع وهويات بصرية ومحتوى إبداعي مدروس للعلامات التجارية التي تسعى لترك انطباع مميز.">Thoughtful websites, visual identities and creative content for brands ready to make a meaningful impression.</p>
 <div class="actions"><a class="btn" href="#work" data-en="SEE WHAT WE CREATE" data-ar="اكتشف أعمالنا">SEE WHAT WE CREATE</a><a class="btn btn-outline" href="#contact" data-en="TELL US YOUR GOAL" data-ar="شاركنا هدفك">TELL US YOUR GOAL</a></div></div>
 <div class="hero-art reveal"><div class="hero-showcase" aria-label="A preview of a thoughtfully designed hospitality website"><div class="showcase-top"><span>AVIRA / DIGITAL EXPERIENCE</span><span>01 — 03</span></div><div class="showcase-window"><div class="showcase-nav"><b>MAISON NOOR</b><span>MENU　 STORY　 VISIT</span></div><div class="showcase-body"><span class="showcase-kicker">A PLACE TO PAUSE</span><strong>Good things<br><i>take time.</i></strong><p>Thoughtful coffee. A slower moment.</p><span class="showcase-cta">EXPLORE THE MENU　↗</span></div><div class="showcase-foot"><span>RIYADH, SAUDI ARABIA</span><span>HOSPITALITY / WEBSITE CONCEPT</span></div></div><div class="showcase-stamp">DESIGNED<br>WITH INTENTION</div></div><div class="hero-note" data-en="Clear thinking. Thoughtful design. Built around your goals." data-ar="فكر واضح. تصميم مدروس. أهدافك في المقدمة.">Clear thinking. Thoughtful design. Built around your goals.</div></div>
 </section>
